@@ -25,7 +25,7 @@ This is a solution to the [FAQ accordion challenge on Frontend Mentor](https://w
 
 ### Links
 
-- Solution URL: [Frontend Mentor](https://github.com/rahulpaul127/faq-accordion)
+- Solution URL: [Frontend Mentor](https://www.frontendmentor.io/solutions/faq-accordion-UgHmvNLJQv)
 - Live Site URL: [GitHub Pages](https://rahulpaul127.github.io/faq-accordion/)
 
 ---
